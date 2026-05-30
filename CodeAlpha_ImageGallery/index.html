@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeAlpha Advanced Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+    <h1>📸 CodeAlpha Advanced Image Gallery</h1>
+
+    <div class="top-controls">
+
+        <input
+        type="text"
+        id="searchInput"
+        placeholder="Search category...">
+
+        <button id="themeBtn">
+            🌙 Theme
+        </button>
+
+    </div>
+
+</header>
+
+<section class="filters">
+
+    <button class="filter-btn active"
+    data-filter="all">
+    All
+    </button>
+
+    <button class="filter-btn"
+    data-filter="nature">
+    Nature
+    </button>
+
+    <button class="filter-btn"
+    data-filter="technology">
+    Technology
+    </button>
+
+    <button class="filter-btn"
+    data-filter="animals">
+    Animals
+    </button>
+
+</section>
+
+<section class="gallery">
+
+    <div class="gallery-item nature">
+        <img src="https://picsum.photos/id/1018/600/400">
+        <div class="overlay">
+
+            <h3>Nature</h3>
+
+            <button class="favorite">
+                ❤️
+            </button>
+
+        </div>
+    </div>
+
+    <div class="gallery-item technology">
+        <img src="https://picsum.photos/id/180/600/400">
+        <div class="overlay">
+
+            <h3>Technology</h3>
+
+            <button class="favorite">
+                ❤️
+            </button>
+
+        </div>
+    </div>
+
+    <div class="gallery-item animals">
+        <img src="https://picsum.photos/id/237/600/400">
+        <div class="overlay">
+
+            <h3>Animals</h3>
+
+            <button class="favorite">
+                ❤️
+            </button>
+
+        </div>
+    </div>
+
+    <div class="gallery-item nature">
+        <img src="https://picsum.photos/id/1015/600/400">
+        <div class="overlay">
+
+            <h3>Nature</h3>
+
+            <button class="favorite">
+                ❤️
+            </button>
+
+        </div>
+    </div>
+
+    <div class="gallery-item technology">
+        <img src="https://picsum.photos/id/0/600/400">
+        <div class="overlay">
+
+            <h3>Technology</h3>
+
+            <button class="favorite">
+                ❤️
+            </button>
+
+        </div>
+    </div>
+
+    <div class="gallery-item animals">
+        <img src="https://picsum.photos/id/433/600/400">
+        <div class="overlay">
+
+            <h3>Animals</h3>
+
+            <button class="favorite">
+                ❤️
+            </button>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- Lightbox -->
+
+<div id="lightbox">
+
+    <span id="closeBtn">
+        &times;
+    </span>
+
+    <img id="lightboxImg">
+
+    <div class="lightbox-controls">
+
+        <button id="prevBtn">
+            ⬅
+        </button>
+
+        <button id="nextBtn">
+            ➡
+        </button>
+
+    </div>
+
+    <div id="counter"></div>
+
+    <div class="extra-controls">
+
+        <button id="downloadBtn">
+            Download
+        </button>
+
+        <button id="slideshowBtn">
+            Slideshow
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
